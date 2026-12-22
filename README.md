@@ -15,7 +15,7 @@ Both are dependency-free: the checker runs on the Python standard library (3.10 
 
 ## Tools
 
-The tools we make for coding agents (memory-dream, rent-check, skill-tuner, pro-gate and the rest) live in [hov-stack](https://github.com/StartupBros-com/hov-stack), with their install steps, releases and issues. [synthetic-panel](https://github.com/StartupBros-com/synthetic-panel), a zero-key synthetic customer panel for testing marketing copy, has its own repo.
+The tools we make for coding agents (memory-dream, rent-check, skill-tuner and the rest) live in [hov-stack](https://github.com/StartupBros-com/hov-stack), with their install steps, releases and issues. [synthetic-panel](https://github.com/StartupBros-com/synthetic-panel), a zero-key synthetic customer panel for testing marketing copy, has its own repo.
 
 ## License
 

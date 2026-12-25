@@ -70,3 +70,17 @@ jobs:
           done < <(find ./notes -type f -print0)
           rm -f site.tmp
           exit "$status"
+
+  # The one check main requires, so its name must not change when a version in a matrix does.
+  # always(), because GitHub counts a skipped required check as passed.
+  ci:
+    needs: [auto-memory, project-memory, site-match]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - env:
+          RESULTS: ${{ join(needs.*.result, ' ') }}
+        run: |
+          echo "$RESULTS"
+          for r in $RESULTS; do [ "$r" = success ] || exit 1; done
